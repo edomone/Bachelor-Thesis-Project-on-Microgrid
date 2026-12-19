@@ -104,4 +104,4 @@ Energy system modelling · unit commitment and economic dispatch · CHP heat-rec
 
 ## Team
 
-Francesco Magosso, Nicolò Mammola, **Edoardo Moneta**, Stefano Tiago. Supervisor: Prof. Riccardo Simonetti, Politecnico di Milano.
+Francesco X, Nicolò Mammola, **Edoardo Moneta**, Stefano Tiago. Supervisor: Prof. Riccardo Simonetti, Politecnico di Milano.
