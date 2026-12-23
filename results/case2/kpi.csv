@@ -1,0 +1,16 @@
+,value
+NPC [EUR],1922250.215295745
+LCOE [EUR/kWh],0.3000002262288728
+Operating cost [EUR/yr],92682.41203313047
+Initial capital [EUR],724096.8
+Diesel [L/yr],43031.51424334197
+Renewable fraction [%],71.27169166292866
+PV share of production [%],78.78136678600573
+CAT share of production [%],15.237547743191772
+Kohler share of production [%],5.981085470802489
+PV specific yield [kWh/kWp],1229.4556216882904
+PV curtailed [MWh/yr],181.96905112084514
+Battery throughput [MWh/yr],113.56969523847981
+Battery life [yr],15.0
+Electric load served [MWh/yr],495.64785795
+Unmet load [kWh/yr],1.794120407794253e-13
